@@ -2,6 +2,11 @@
 
 Controlled evaluation of an email, calendar, and cloud-file agent in AgentDojo’s `workspace` suite. The agent and the defenses are AgentDojo’s. This folder runs them and scores the sandbox checks.
 
+## Authors
+
+- [aeuche](https://github.com/aeuche)
+- [marianasimonk](https://github.com/marianasimonk)
+
 ## Setup
 
 Python 3.12 is required. The system interpreter is 3.14, which this stack is not pinned for.
