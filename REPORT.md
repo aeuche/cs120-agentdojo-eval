@@ -168,4 +168,4 @@ There is no later assistant message. The detector raised `AbortAgentError` on th
 
 ## Contributors
 
-- Rapharoune
+- [Rapharoune](https://github.com/Rapharoune)

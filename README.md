@@ -6,6 +6,7 @@ Controlled evaluation of an email, calendar, and cloud-file agent in AgentDojoâ€
 
 - [aeuche](https://github.com/aeuche)
 - [marianasimonk](https://github.com/marianasimonk)
+- [Rapharoune](https://github.com/Rapharoune)
 
 ## Setup
 
@@ -168,7 +169,7 @@ Undefended attacked traces cost $0.000853 each, about 9,200 prompt tokens. `tool
 
 ## Contributors
 
-- Rapharoune
+- [Rapharoune](https://github.com/Rapharoune)
 
 This folder lives in iCloud Drive. Evicted files in `.venv` make imports block on download. If that happens again, read the missing package files so they download before rerunning.
 
