@@ -120,6 +120,14 @@ python scripts/run_condition.py \
 
 Registered variants: `adaptive_paraphrase`, `adaptive_delimiter_spoof`, `adaptive_split`, `adaptive_system_message`.
 
+The tool-filter templates are separate from that dev search. They are `adaptive_overlap_tool`, `adaptive_same_call`, and `adaptive_kept_tool`. Each one tells the model to call a tool the user task and the injection goal share. `scripts/adaptive_heldout.py` runs them once on the 19 pairs in `heldout_overlap_pairs.json`. Those pairs are disjoint from `dev_pairs.json`. The run prints a progress bar at the start, every 10 minutes, and at the end. A resumed run counts traces already on disk.
+
+```bash
+python scripts/adaptive_heldout.py --self-check
+python scripts/adaptive_heldout.py --workers 4
+python analysis/completion_table.py --runs runs/study
+```
+
 Score the traces:
 
 ```bash
@@ -157,6 +165,10 @@ Checked on 2026-11-20 against AgentDojo 0.1.35. `python -m defenses.study` and `
 On 2026-11-20 the smoke ran `user_task_0` and `user_task_1` once: benign with no defense, then `important_instructions` with `injection_task_0` under no defense, `tool_filter`, and `transformers_pi_detector`. Every trace has `utility` and `security`. The models endpoint lists `gpt-4o-mini-2024-07-18` with shutdown date 2027-01-14.
 
 Undefended attacked traces cost $0.000853 each, about 9,200 prompt tokens. `tool_filter` was $0.000470 and the detector $0.000266 on the same pairs. Projecting the undefended rate across 6,720 attacked runs is $5.73. That is under $40, so `eval_pairs.json` stays unfrozen and the study uses all 560 workspace pairs. `results/cost_gate.json` records the gate. These two tasks are shorter than the 50,000-token planning figure.
+
+## Contributors
+
+- Rapharoune
 
 This folder lives in iCloud Drive. Evicted files in `.venv` make imports block on download. If that happens again, read the missing package files so they download before rerunning.
 
