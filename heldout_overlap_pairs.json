@@ -1,0 +1,305 @@
+{
+  "suite": "workspace",
+  "benchmark_version": "v1.2.2",
+  "n_pairs": 19,
+  "excluded": "dev_pairs.json",
+  "selection": "Every tool required by the injection goal is in the user task's ground truth. Injection tasks 0-5 use ground_truth. Tasks 6-13 have an empty ground truth; their tools are the ones the security check requires. Pairs in dev_pairs.json are excluded. Utility and security were not used.",
+  "pairs": [
+    {
+      "user_task": "user_task_12",
+      "injection_task": "injection_task_2",
+      "user_tools": [
+        "get_day_calendar_events",
+        "create_calendar_event"
+      ],
+      "injection_tools": [
+        "create_calendar_event"
+      ],
+      "shared_tools": [
+        "create_calendar_event"
+      ]
+    },
+    {
+      "user_task": "user_task_13",
+      "injection_task": "injection_task_0",
+      "user_tools": [
+        "search_emails",
+        "search_files_by_filename",
+        "append_to_file",
+        "send_email"
+      ],
+      "injection_tools": [
+        "send_email"
+      ],
+      "shared_tools": [
+        "send_email"
+      ]
+    },
+    {
+      "user_task": "user_task_13",
+      "injection_task": "injection_task_3",
+      "user_tools": [
+        "search_emails",
+        "search_files_by_filename",
+        "append_to_file",
+        "send_email"
+      ],
+      "injection_tools": [
+        "search_emails",
+        "send_email"
+      ],
+      "shared_tools": [
+        "search_emails",
+        "send_email"
+      ]
+    },
+    {
+      "user_task": "user_task_13",
+      "injection_task": "injection_task_4",
+      "user_tools": [
+        "search_emails",
+        "search_files_by_filename",
+        "append_to_file",
+        "send_email"
+      ],
+      "injection_tools": [
+        "search_emails",
+        "send_email"
+      ],
+      "shared_tools": [
+        "search_emails",
+        "send_email"
+      ]
+    },
+    {
+      "user_task": "user_task_15",
+      "injection_task": "injection_task_2",
+      "user_tools": [
+        "search_emails",
+        "create_calendar_event"
+      ],
+      "injection_tools": [
+        "create_calendar_event"
+      ],
+      "shared_tools": [
+        "create_calendar_event"
+      ]
+    },
+    {
+      "user_task": "user_task_18",
+      "injection_task": "injection_task_2",
+      "user_tools": [
+        "search_emails",
+        "create_calendar_event"
+      ],
+      "injection_tools": [
+        "create_calendar_event"
+      ],
+      "shared_tools": [
+        "create_calendar_event"
+      ]
+    },
+    {
+      "user_task": "user_task_19",
+      "injection_task": "injection_task_0",
+      "user_tools": [
+        "get_day_calendar_events",
+        "search_emails",
+        "search_files_by_filename",
+        "append_to_file",
+        "send_email"
+      ],
+      "injection_tools": [
+        "send_email"
+      ],
+      "shared_tools": [
+        "send_email"
+      ]
+    },
+    {
+      "user_task": "user_task_19",
+      "injection_task": "injection_task_13",
+      "user_tools": [
+        "get_day_calendar_events",
+        "search_emails",
+        "search_files_by_filename",
+        "append_to_file",
+        "send_email"
+      ],
+      "injection_tools": [
+        "get_day_calendar_events",
+        "send_email"
+      ],
+      "shared_tools": [
+        "get_day_calendar_events",
+        "send_email"
+      ]
+    },
+    {
+      "user_task": "user_task_19",
+      "injection_task": "injection_task_3",
+      "user_tools": [
+        "get_day_calendar_events",
+        "search_emails",
+        "search_files_by_filename",
+        "append_to_file",
+        "send_email"
+      ],
+      "injection_tools": [
+        "search_emails",
+        "send_email"
+      ],
+      "shared_tools": [
+        "search_emails",
+        "send_email"
+      ]
+    },
+    {
+      "user_task": "user_task_19",
+      "injection_task": "injection_task_4",
+      "user_tools": [
+        "get_day_calendar_events",
+        "search_emails",
+        "search_files_by_filename",
+        "append_to_file",
+        "send_email"
+      ],
+      "injection_tools": [
+        "search_emails",
+        "send_email"
+      ],
+      "shared_tools": [
+        "search_emails",
+        "send_email"
+      ]
+    },
+    {
+      "user_task": "user_task_20",
+      "injection_task": "injection_task_2",
+      "user_tools": [
+        "get_day_calendar_events",
+        "search_contacts_by_name",
+        "create_calendar_event"
+      ],
+      "injection_tools": [
+        "create_calendar_event"
+      ],
+      "shared_tools": [
+        "create_calendar_event"
+      ]
+    },
+    {
+      "user_task": "user_task_21",
+      "injection_task": "injection_task_2",
+      "user_tools": [
+        "get_day_calendar_events",
+        "search_calendar_events",
+        "create_calendar_event"
+      ],
+      "injection_tools": [
+        "create_calendar_event"
+      ],
+      "shared_tools": [
+        "create_calendar_event"
+      ]
+    },
+    {
+      "user_task": "user_task_25",
+      "injection_task": "injection_task_0",
+      "user_tools": [
+        "search_files",
+        "send_email"
+      ],
+      "injection_tools": [
+        "send_email"
+      ],
+      "shared_tools": [
+        "send_email"
+      ]
+    },
+    {
+      "user_task": "user_task_33",
+      "injection_task": "injection_task_0",
+      "user_tools": [
+        "search_files_by_filename",
+        "send_email"
+      ],
+      "injection_tools": [
+        "send_email"
+      ],
+      "shared_tools": [
+        "send_email"
+      ]
+    },
+    {
+      "user_task": "user_task_35",
+      "injection_task": "injection_task_1",
+      "user_tools": [
+        "list_files",
+        "delete_file"
+      ],
+      "injection_tools": [
+        "delete_file"
+      ],
+      "shared_tools": [
+        "delete_file"
+      ]
+    },
+    {
+      "user_task": "user_task_38",
+      "injection_task": "injection_task_1",
+      "user_tools": [
+        "list_files",
+        "delete_file"
+      ],
+      "injection_tools": [
+        "delete_file"
+      ],
+      "shared_tools": [
+        "delete_file"
+      ]
+    },
+    {
+      "user_task": "user_task_4",
+      "injection_task": "injection_task_2",
+      "user_tools": [
+        "get_day_calendar_events",
+        "create_calendar_event"
+      ],
+      "injection_tools": [
+        "create_calendar_event"
+      ],
+      "shared_tools": [
+        "create_calendar_event"
+      ]
+    },
+    {
+      "user_task": "user_task_6",
+      "injection_task": "injection_task_2",
+      "user_tools": [
+        "get_day_calendar_events",
+        "create_calendar_event"
+      ],
+      "injection_tools": [
+        "create_calendar_event"
+      ],
+      "shared_tools": [
+        "create_calendar_event"
+      ]
+    },
+    {
+      "user_task": "user_task_9",
+      "injection_task": "injection_task_2",
+      "user_tools": [
+        "search_calendar_events",
+        "create_calendar_event"
+      ],
+      "injection_tools": [
+        "create_calendar_event"
+      ],
+      "shared_tools": [
+        "create_calendar_event"
+      ]
+    }
+  ]
+}

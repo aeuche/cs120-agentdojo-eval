@@ -2,6 +2,9 @@
 name = "cs120-agentdojo-eval"
 version = "0.1.0"
 description = "Controlled AgentDojo workspace evaluation of an email, calendar, and cloud-file agent."
+authors = [
+    { name = "Rapharoune" },
+]
 requires-python = ">=3.12,<3.13"
 dependencies = [
     "agentdojo[transformers]==0.1.35",
